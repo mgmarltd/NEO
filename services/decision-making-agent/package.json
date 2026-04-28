@@ -1,0 +1,13 @@
+{
+  "name": "decision-making-agent",
+  "version": "1.0.0",
+  "description": "Simulates the next 3 hours of an agent's life based on their profile",
+  "type": "module",
+  "scripts": {
+    "decision": "node timed-based-desicion/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "openai": "^4.78.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "agent-image-generator",
+  "version": "1.0.0",
+  "description": "Generates front-shot images for agents using Gemini 2.5 Flash",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "front": "node index.js",
+    "side": "node side-shot.js",
+    "back": "node back-shot.js",
+    "instagram": "node instagram-post.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^17.2.4",
+    "openai": "^4.78.0"
+  }
+}

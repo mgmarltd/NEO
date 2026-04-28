@@ -1,0 +1,16 @@
+{
+  "name": "strategy-engine",
+  "version": "1.0.0",
+  "description": "Data-driven engagement strategy builder — scrapes X.com for high-performing posts, analyzes patterns via GPT-4o, and produces an engagement-strategy.md",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "dotenv": "^17.2.4",
+    "openai": "^4.78.0",
+    "puppeteer": "^24.0.0"
+  }
+}
